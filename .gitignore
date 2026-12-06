@@ -1,0 +1,11 @@
+# generated
+output/
+__pycache__/
+*.pyc
+# not redistributable / private
+weather/*.epw
+weather/*.ddy
+*.csv
+*meter*
+*.pdf
+data/private/
